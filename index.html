@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tribute to Johan Cruyff</title>
+   <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+            color: #333;
+        }
+        header {
+            background-color: #1a1a1a;
+            color: #ffffff;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #333;
+            position: sticky;
+            top: 0;
+            padding: 15px 0;
+            text-align: center;
+            z-index: 1000;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 25px;
+        }
+        nav ul li a {
+            color: #ffcc00;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav ul li a:hover {
+            color: #fff;
+        }
+        #main {
+            max-width: 850px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        #img-div {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        #image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+        #img-caption {
+            font-style: italic;
+            margin-top: 15px;
+            color: #666;
+            font-size: 0.95em;
+        }
+        h2, h3 {
+            color: #1a1a1a;
+            border-bottom: 2px solid #ffcc00;
+            display: inline-block;
+            margin-top: 30px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 12px;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+            background: #1a1a1a;
+            color: #888;
+            font-size: 0.9em;
+        }
+        @media (max-width: 600px) {
+            #main { margin: 10px; padding: 20px; }
+            nav ul li { display: block; margin: 10px 0; }
+        } 
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Johan Cruyff</h1>
+        <p>The Total Footballer: Architect of Modern Soccer</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">The Legend</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#legacy">His Philosophy</a></li>
+        </ul>
+    </nav>
+
+    <main id="main">
+        <section id="img-div">
+            <img id="image" src="Cruyff2.jpeg" alt="Johan Cruyff playing for the Netherlands">
+            <p id="img-caption">Cruyff in action during the 1974 World Cup, showcasing his technical brilliance.</p>
+        </section>
+
+        <article id="tribute-info">
+            <h2 id="about">The Legend : Johan Cruyff</h2>
+            <p>Johan Cruyff was a Dutch professional football player and coach. As a player, he won the Ballon d'Or three times. He is widely regarded as one of the greatest players in the history of the sport and the primary exponent of the football philosophy known as "Total Football."</p>
+
+            <h3 id="achievements">His Achievements : Career Highlights</h3>
+            <ul>
+                <li><strong>Ajax Dynasty:</strong> Won eight Eredivisie titles and three consecutive European Cups.</li>
+                <li><strong>Ballon d'Or:</strong> Named European Footballer of the Year in 1971, 1973, and 1974.</li>
+                <li><strong>Coaching Success:</strong> Transformed FC Barcelona into a "Dream Team," winning four straight league titles and their first European Cup in 1992.</li>
+                <li><strong>The Cruyff Turn:</strong> Famous for his iconic feint move used to bypass defenders.</li>
+            </ul>
+
+            <h3 id="legacy">His Philosophy : The Legacy</h3>
+            <p>Cruyff's influence goes beyond trophies. He changed how football is thought about, focusing on space, movement, and technical skill. His impact is still felt today in the tactics of top coaches like Pep Guardiola.</p>
+            <p><em>"Quality without results is pointless. Results without quality is boring."</em> — Johan Cruyff</p>
+        </article>
+
+        <section style="text-align: center; margin-top: 40px;">
+            <p>Read more about this icon on his 
+                <a id="tribute-link" href="https://en.wikipedia.org/wiki/Johan_Cruyff" target="_blank" style="color: #0056b3; font-weight: bold;">Official Wiki Page</a>.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created as a tribute to the legendary Johan Cruyff.</p>
+    </footer>
+</body>
+</html>
